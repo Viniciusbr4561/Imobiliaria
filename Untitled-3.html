@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Aluguel de Imóveis</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+    .property {
+      background-color: white;
+      width: 300px;
+      margin: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      overflow: hidden;
+    }
+    .property-info {
+      padding: 15px;
+    }
+    .property-info h2 {
+      margin: 0;
+      font-size: 1.2em;
+    }
+    .property-info p {
+      color: #555;
+    }
+    .price {
+      color: #006600;
+      font-weight: bold;
+      font-size: 1.1em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Casas e Apartamentos para Alugar</h1>
+    <p>Confira nossas opções de imóveis disponíveis</p>
+  </header>
+
+  <div class="container">
+
+    <div class="property">
+      <img src="cg.jpg" alt="Casa em Campo Grande">
+      <div class="property-info">
+        <h2><a href="rj.html">Casa em Campo Grande - RJ </a></h2>
+        <p>3 quartos, 2 banheiros, quintal amplo e garagem para 2 carros.</p>
+        <p class="price">R$ 2.300 / mês</p>
+      </div>
+    </div>
+
+    <div class="property">
+      <img src="copacabana.jpg" alt="Apartamento em Copacabana">
+      <div class="property-info">
+        <h2><a href="copa.html">Apartamento em Copacabana - RJ</a> </h2>
+        <p>2 quartos, vista para o mar, cozinha planejada e portaria 24h.</p>
+        <p class="price">R$ 4.500 / mês</p>
+      </div>
+    </div>
+
+    <div class="property">
+      <img src="sp.jpg" alt="Apartamento em São Paulo">
+      <div class="property-info">
+        <h2><a href="sp.html">Apartamento em Moema - SP </a>
+        </h2>
+        <p>Studio moderno, mobiliado, ideal para solteiros ou casal jovem.</p>
+        <p class="price">R$ 3.100 / mês</p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
